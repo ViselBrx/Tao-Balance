@@ -1,0 +1,21 @@
+{
+  "name": "tao-balance",
+  "displayName": "Tao Balance",
+  "description": "%extension.description%",
+  "version": "0.0.1",
+  "license": "MPL-2.0",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other"],
+  "main": "./out/extension.js",
+  "activationEvents": ["onView:taoBalance.sidebar"],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [{ "id": "taoBalance", "title": "Tao Balance", "icon": "Assets/tao.png" }]
+    },
+    "views": {
+      "taoBalance": [{ "type": "webview", "id": "taoBalance.sidebar", "name": "%sidebar.name%" }]
+    }
+  },
+  "scripts": { "compile": "tsc -p ." },
+  "devDependencies": { "@types/vscode": "^1.85.0", "typescript": "^5.7.3" }
+}
