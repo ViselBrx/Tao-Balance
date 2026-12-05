@@ -5,6 +5,7 @@
       "name": "Tao Balance",
       "type": "extensionHost",
       "request": "launch",
+      "preLaunchTask": "compile",
       "args": ["--extensionDevelopmentPath=${workspaceFolder}"]
     }
   ]

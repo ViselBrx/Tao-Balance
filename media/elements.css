@@ -1,0 +1,24 @@
+[data-element='wood'] {
+  --element-color: #68ad79;
+  --element-shade: #345d43;
+}
+
+[data-element='fire'] {
+  --element-color: #e16b59;
+  --element-shade: #823d35;
+}
+
+[data-element='earth'] {
+  --element-color: #c8a36a;
+  --element-shade: #77603d;
+}
+
+[data-element='metal'] {
+  --element-color: #b0b7c4;
+  --element-shade: #626c7c;
+}
+
+[data-element='water'] {
+  --element-color: #619ee0;
+  --element-shade: #355d89;
+}

@@ -1,21 +1,191 @@
 {
   "name": "tao-balance",
   "displayName": "Tao Balance",
+  "publisher": "hellsparadise",
   "description": "%extension.description%",
-  "version": "0.0.1",
+  "version": "0.1.4",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ViselBrx/Tao-Balance.git"
+  },
   "license": "MPL-2.0",
-  "engines": { "vscode": "^1.85.0" },
-  "categories": ["Other"],
+  "icon": "Assets/sagiri.jpg",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes",
+    "Other"
+  ],
+  "keywords": [
+    "anime",
+    "manga",
+    "Hell's Paradise",
+    "Hells Paradise",
+    "Hell's Paradise: Jigokuraku",
+    "Jigokuraku",
+    "Jigokuraku anime",
+    "Jigokuraku manga",
+    "地獄楽",
+    "Tao",
+    "Tao Balance",
+    "Wu Xing",
+    "five elements",
+    "elemental affinity",
+    "elemental balance",
+    "timer",
+    "countdown",
+    "focus timer",
+    "focus",
+    "personalization",
+    "theme companion",
+    "Hells Paraside Theme",
+    "Sagiri",
+    "Yamada Asaemon Sagiri",
+    "Gabimaru",
+    "Yuzuriha",
+    "Tao Fa",
+    "tasks",
+    "statistics",
+    "productivity"
+  ],
   "main": "./out/extension.js",
-  "activationEvents": ["onView:taoBalance.sidebar"],
+  "activationEvents": [
+    "onView:taoBalance.sidebar"
+  ],
   "contributes": {
     "viewsContainers": {
-      "activitybar": [{ "id": "taoBalance", "title": "Tao Balance", "icon": "Assets/tao.png" }]
+      "activitybar": [
+        {
+          "id": "taoBalance",
+          "title": "Tao Balance",
+          "icon": "Assets/tao.png"
+        }
+      ]
     },
     "views": {
-      "taoBalance": [{ "type": "webview", "id": "taoBalance.sidebar", "name": "%sidebar.name%" }]
+      "taoBalance": [
+        {
+          "type": "webview",
+          "id": "taoBalance.sidebar",
+          "name": "%sidebar.name%"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "taoBalance.open",
+        "title": "%command.open%",
+        "category": "Tao Balance"
+      },
+      {
+        "command": "taoBalance.viewTao",
+        "title": "%command.viewTao%",
+        "category": "Tao Balance"
+      },
+      {
+        "command": "taoBalance.resetTao",
+        "title": "%command.resetTao%",
+        "category": "Tao Balance"
+      },
+      {
+        "command": "taoBalance.viewCycle",
+        "title": "%command.viewCycle%",
+        "category": "Tao Balance"
+      },
+      {
+        "command": "taoBalance.changeLanguage",
+        "title": "%command.changeLanguage%",
+        "category": "Tao Balance"
+      },
+      {
+        "command": "taoBalance.openTasks",
+        "title": "%command.openTasks%",
+        "category": "Tao Balance"
+      },
+      {
+        "command": "taoBalance.openInsights",
+        "title": "%command.openInsights%",
+        "category": "Tao Balance"
+      },
+      {
+        "command": "taoBalance.openTimer",
+        "title": "%command.openTimer%",
+        "category": "Tao Balance"
+      }
+    ],
+    "configuration": {
+      "title": "Tao Balance",
+      "properties": {
+        "taoBalance.language": {
+          "type": "string",
+          "default": "auto",
+          "enum": [
+            "auto",
+            "en",
+            "pt-BR",
+            "es"
+          ],
+          "enumDescriptions": [
+            "%language.auto%",
+            "English",
+            "Português brasileiro",
+            "Español"
+          ],
+          "description": "%configuration.language%",
+          "scope": "application"
+        },
+        "taoBalance.timer.durationByTao": {
+          "type": "object",
+          "default": {
+            "wood": 25,
+            "fire": 20,
+            "earth": 30,
+            "metal": 25,
+            "water": 20
+          },
+          "additionalProperties": false,
+          "properties": {
+            "wood": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 240
+            },
+            "fire": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 240
+            },
+            "earth": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 240
+            },
+            "metal": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 240
+            },
+            "water": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 240
+            }
+          },
+          "description": "%configuration.timer%",
+          "scope": "application"
+        }
+      }
     }
   },
-  "scripts": { "compile": "tsc -p ." },
-  "devDependencies": { "@types/vscode": "^1.85.0", "typescript": "^5.7.3" }
+  "scripts": {
+    "compile": "tsc -p . && node -e \"const fs = require('node:fs'); if (fs.existsSync('languages')) { for (const file of fs.readdirSync('languages')) { if (/^package\\.nls(?:\\.[a-zA-Z-]+)?\\.json$/.test(file)) fs.copyFileSync('languages/' + file, file); } }\"",
+    "vscode:prepublish": "npm run compile",
+    "package": "vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.130",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.7.3"
+  }
 }

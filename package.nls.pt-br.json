@@ -1,4 +1,15 @@
 {
-  "extension.description": "Esboço da barra lateral Tao Balance para complementar o tema Hell's Paradise.",
-  "sidebar.name": "Descubra seu Tao"
+  "extension.description": "Cronômetro, tarefas e estatísticas inspirados no Tao de Hell’s Paradise: Jigokuraku.",
+  "sidebar.name": "Descubra seu Tao",
+  "command.open": "Abrir",
+  "command.viewTao": "Ver meu Tao",
+  "command.resetTao": "Redefinir Tao",
+  "command.viewCycle": "Ver ciclo elemental",
+  "command.changeLanguage": "Alterar idioma",
+  "language.auto": "Seguir o idioma de exibição do VS Code",
+  "configuration.language": "Idioma do Tao Balance. Altere aqui ou na barra lateral.",
+  "configuration.timer": "Duração padrão da contagem regressiva, em minutos, para cada Tao. Você pode alterá-la antes de iniciar ou salvá-la pela barra lateral. Estas preferências editáveis não representam atributos do anime.",
+  "command.openTasks": "Abrir tarefas",
+  "command.openInsights": "Ver estatísticas",
+  "command.openTimer": "Abrir cronômetro"
 }

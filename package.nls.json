@@ -1,4 +1,15 @@
 {
-  "extension.description": "A Tao Balance sidebar sketch to complement the Hell's Paradise theme.",
-  "sidebar.name": "Discover Your Tao"
+  "extension.description": "Focus timer, tasks, and insights inspired by the Tao of Hell’s Paradise: Jigokuraku.",
+  "sidebar.name": "Discover Your Tao",
+  "command.open": "Open",
+  "command.viewTao": "View My Tao",
+  "command.resetTao": "Reset Tao",
+  "command.viewCycle": "View Elemental Cycle",
+  "command.changeLanguage": "Change Language",
+  "language.auto": "Follow VS Code display language",
+  "configuration.language": "Language of Tao Balance. Change it here or in the sidebar.",
+  "configuration.timer": "Default countdown duration in minutes for each Tao. You can change the duration before starting or save it from the sidebar. These editable preferences do not represent attributes from the anime.",
+  "command.openTasks": "Open Tasks",
+  "command.openInsights": "View Insights",
+  "command.openTimer": "Open Timer"
 }

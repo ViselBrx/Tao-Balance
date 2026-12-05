@@ -1,0 +1,9 @@
+.git/**
+.vscode/**
+node_modules/**
+src/**
+languages/**
+artifacts/**
+tsconfig.json
+package-lock.json
+**/*.vsix
