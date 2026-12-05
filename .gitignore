@@ -3,3 +3,4 @@ out/
 artifacts/
 *.vsix
 /package.nls*.json
+.vscode/
